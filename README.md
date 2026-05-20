@@ -1,2 +1,1 @@
-# X20-Cars
-CRUD simples em PHP de concessionaria de carros para projeto de faculdade.
+PHP-based dealership management system developed as a college project, focused on CRUD operations and continuous improvement for learning and software development.
